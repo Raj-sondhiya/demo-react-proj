@@ -1,0 +1,36 @@
+{
+  "name": "@ramrajpanwar96/test-package-by-ram",
+  "version": "1.0.5",
+  "description": "A test package to check npm package functionality",
+  "type": "module",
+  "main": "dist/index.js",
+  "peerDependencies": {
+    "react": "^19.2.0"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "prepare": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raj-sondhiya/demo-react-proj.git"
+  },
+  "keywords": [
+    "test",
+    "utility",
+    "npm-package"
+  ],
+  "author": "ramraj panwar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Raj-sondhiya/demo-react-proj/issues"
+  },
+  "homepage": "https://github.com/Raj-sondhiya/demo-react-proj#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}
