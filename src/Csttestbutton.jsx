@@ -9,7 +9,7 @@ export default function Csttestbutton({ label = "Click Me",type,...props }) {
                 color: "white",
                 border: "none",
                 borderRadius: "6px",
-                cursor: "pointer"
+                cursor: "normal"
             }}
             
         >
